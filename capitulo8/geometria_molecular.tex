@@ -1,0 +1,33 @@
+\documentclass{article}
+\usepackage{graphicx, amsmath, amssymb}
+
+\title{Geometría Molecular y Teoría del Enlace de Valencia -- Capítulo 8}
+\author{Ignacio Mansilla}
+\date{Mayo 2026}
+
+% --- Configuración Profesional del Índice (tocloft) ---
+\usepackage{tocloft}
+\usepackage[hidelinks, unicode]{hyperref}
+\renewcommand{\contentsname}{Índice}
+
+% Estilo para Capítulos (Partes)
+\renewcommand{\cftpartfont}{\bfseries\large}
+\renewcommand{\cftpartpagefont}{\bfseries\large}
+\renewcommand{\cftpartleader}{\cftdotfill{\cftdotsep}} % Línea de puntos para capítulos
+\setlength{\cftbeforepartskip}{3.0ex plus 1.0ex minus 1.0ex} % Espaciado antes de cada capítulo
+
+% Estilo para Secciones (Subtemas)
+\renewcommand{\cftsecfont}{\normalfont}
+\renewcommand{\cftsecpagefont}{\normalfont}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}} % Línea de puntos para secciones
+\setlength{\cftsecindent}{1.8em} % Sangría para jerarquía clara
+\setlength{\cftbeforesecskip}{0.8ex plus 0.2ex minus 0.2ex} % Espaciado entre secciones
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+
+\input{capitulo8/capitulo8_main.tex}
+
+\end{document}

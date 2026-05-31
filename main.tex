@@ -1,0 +1,57 @@
+\documentclass{article}
+\usepackage{graphicx, amsmath, amssymb}
+\usepackage{booktabs}
+\usepackage{chemfig}
+\usepackage{tocloft}
+\usepackage[hidelinks, unicode, bookmarks=true, bookmarksopen=true, bookmarksdepth=3]{hyperref}
+
+% --- Configuración Profesional del Índice (tocloft) ---
+\renewcommand{\contentsname}{Índice}
+
+% Estilo para Capítulos (Partes)
+\renewcommand{\cftpartfont}{\bfseries\large}
+\renewcommand{\cftpartpagefont}{\bfseries\large}
+\renewcommand{\cftpartleader}{\cftdotfill{\cftdotsep}} % Línea de puntos para capítulos
+\setlength{\cftbeforepartskip}{3.0ex plus 1.0ex minus 1.0ex} % Espaciado antes de cada capítulo
+
+% Estilo para Secciones (Subtemas)
+\renewcommand{\cftsecfont}{\normalfont}
+\renewcommand{\cftsecpagefont}{\normalfont}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}} % Línea de puntos para secciones
+\setlength{\cftsecindent}{1.8em} % Sangría para jerarquía clara
+\setlength{\cftbeforesecskip}{0.8ex plus 0.2ex minus 0.2ex} % Espaciado entre secciones
+
+
+\title{Ejercicios de Química General}
+\author{Ignacio Mansilla}
+\date{Mayo 2026}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+
+\input{capitulo1/capitulo1.tex}
+\clearpage
+\input{capitulo2/capitulo2.tex}
+\clearpage
+\input{capitulo3/capitulo3.tex}
+\clearpage
+\input{capitulo4/capitulo4.tex}
+\clearpage
+\input{capitulo5/capitulo5.tex}
+\clearpage
+\input{capitulo6/capitulo6.tex}
+\clearpage
+\input{capitulo7/capitulo7.tex}
+\clearpage
+\input{capitulo8/capitulo8.tex}
+\clearpage
+\input{capitulo9/capitulo9.tex}
+\clearpage
+\input{capitulo10/capitulo10.tex}
+\clearpage
+\input{capitulo11/capitulo11.tex}
+\clearpage
+\input{capitulo12/capitulo12.tex}
+\end{document}
